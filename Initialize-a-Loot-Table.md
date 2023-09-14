@@ -1,4 +1,4 @@
-`
+`TypeScript
 import { LootTable, LootPool, ArtistryPool } from "./loot/LootTable.js";
 
 (function main(): void {
